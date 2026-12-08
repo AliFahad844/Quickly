@@ -39,3 +39,5 @@ AGENTS.md
 tasks.md
 .omo/
 .commandcode/
+# Deploy checklist holds a live secret, never commit it
+DEPLOY_CHECKLIST.md
